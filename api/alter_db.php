@@ -1,0 +1,1 @@
+<?php require_once __DIR__ . "/config/database.php"; require_once __DIR__ . "/utils/env.php"; loadEnv(); $db = getPDO(); try { $db->exec("ALTER TABLE activities ADD COLUMN images TEXT NULL"); echo "Success"; } catch (Exception $e) { echo $e->getMessage(); }

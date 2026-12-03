@@ -1,0 +1,9 @@
+RewriteEngine On
+
+# Route all API requests to the PHP router.
+RewriteRule ^api(/.*)?$ api/index.php [L,QSA]
+
+# Fall back to the frontend app for non-API routes.
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule . index.html [L]
