@@ -1,7 +1,0 @@
-RewriteEngine On
-
-# Allow direct access to files or folders if they exist
-RewriteCond %{REQUEST_FILENAME} !-f
-RewriteCond %{REQUEST_FILENAME} !-d
-
-RewriteRule ^(.*)$ index.php [QSA,L]
